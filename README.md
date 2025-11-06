@@ -136,7 +136,7 @@ HR Team
 
 | Method | Endpoint | Description |
 |---------|-----------|-------------|
-| `POST` | `/api/send-email` | Sends an email using provided candidate data |
+| `POST` | `/send-email` | Sends an email using provided candidate data |
 
 ### Example Request Body
 ```json
