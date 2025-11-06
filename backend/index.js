@@ -13,10 +13,6 @@ app.use(express.json());
 // POST route to send email
 app.post("/send-email", async (req, res) => {
   const { name, email, position, status } = req.body;
-
-  console.log(name,email,position,status);
-  console.log(process.env.EMAIL_PASS);
-  
   
 
   if (!name || !email || !position || !status) {
